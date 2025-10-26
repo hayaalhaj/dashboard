@@ -1,0 +1,86 @@
+/* margin */
+
+.m-r-5{
+    margin-right: 5px;
+}
+.m-r-10{
+    margin-right: 10px;
+}
+.m-r-15{
+    margin-right: 15px;
+}
+.m-r-20{
+    margin-right: 20px;
+}
+.m-r-30{
+    margin-right: 30px;
+}
+.m-l-5{
+    margin-right: 5px;
+}
+.m-l-10{
+    margin-right: 10px;
+}
+.m-l-15{
+    margin-right: 15px;
+}
+.m-l-20{
+    margin-right: 20px;
+}
+.m-l-30{
+    margin-right: 30px;
+}
+.m-t-5{
+    margin-right: 5px;
+}
+.m-t-10{
+    margin-right: 10px;
+}
+.m-t-15{
+    margin-right: 15px;
+}
+.m-t-20{
+    margin-right: 20px;
+}
+.m-t-30{
+    margin-right: 30px;
+}
+
+.m-b-5{
+    margin-right: 5px;
+}
+.m-b-10{
+    margin-right: 10px;
+}
+.m-b-15{
+    margin-right: 15px;
+}
+.m-b-20{
+    margin-right: 20px;
+}
+.m-b-30{
+    margin-right: 30px;
+}
+
+/* padding */
+.p-r-0{
+    padding-right: 0;
+}
+.p-l-0{
+    padding-left: 0;
+}
+.p-b-0{
+    padding-bottom: 0;
+}
+.p-t-0{
+    padding-top: 0;
+}
+
+
+
+/* flex */
+.h-flex-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
